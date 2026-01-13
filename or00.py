@@ -338,7 +338,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.title("🐎 청은(淸圁)의 2026 전략가")
+st.title("🐎 청은(淸圁)의 2026 전략")
 st.caption("청은기문명리연구소의 정통 명리학 알고리즘과 AI 오라클 엔진의 만남")
 st.markdown("---")
 
